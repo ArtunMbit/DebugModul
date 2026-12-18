@@ -1,0 +1,2 @@
+I started by finding line 64-66 in Board.java, where I found the code that was supposed to randomly decide what direction the boat was facing. This brought me to the Random.nextInt boundary being exclusive, making it a fast fix.
+Next I searched the code for "Sunk", leading me to line 31 of BattleShipGame.java. Moving to the definition of board.isSunk, I quickly saw the error in the comparison code.
